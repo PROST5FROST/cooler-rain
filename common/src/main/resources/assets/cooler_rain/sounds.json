@@ -1,0 +1,114 @@
+{
+  "rain_metal": {
+    "subtitle": "sounds.cooler_rain.rain_metal",
+    "sounds": [
+      "cooler_rain:rain_metal_1",
+      "cooler_rain:rain_metal_2",
+      "cooler_rain:rain_metal_3",
+      "cooler_rain:rain_metal_4",
+      "cooler_rain:rain_metal_5",
+      "cooler_rain:rain_metal_6",
+      "cooler_rain:rain_metal_7",
+      "cooler_rain:rain_metal_8",
+      "cooler_rain:rain_metal_9",
+      "cooler_rain:rain_metal_10"
+
+    ]
+  },
+  "rain_fabric": {
+    "subtitle": "sounds.cooler_rain.rain_fabric",
+    "sounds": [
+      "cooler_rain:rain_fabric_1",
+      "cooler_rain:rain_fabric_2",
+      "cooler_rain:rain_fabric_3",
+      "cooler_rain:rain_fabric_4",
+      "cooler_rain:rain_fabric_5",
+      "cooler_rain:rain_fabric_6"
+
+
+    ]
+  },
+  "rain_foliage": {
+    "subtitle": "sounds.cooler_rain.rain_foliage",
+    "sounds": [
+      "cooler_rain:rain_foliage_1",
+      "cooler_rain:rain_foliage_2",
+      "cooler_rain:rain_foliage_3",
+      "cooler_rain:rain_foliage_4",
+      "cooler_rain:rain_foliage_5",
+      "cooler_rain:rain_foliage_6"
+    ]
+  },
+  "rain_glass": {
+    "subtitle": "sounds.cooler_rain.rain_glass",
+    "sounds": [
+      "cooler_rain:rain_glass_1",
+      "cooler_rain:rain_glass_2",
+      "cooler_rain:rain_glass_3",
+      "cooler_rain:rain_glass_4",
+      "cooler_rain:rain_glass_5",
+      "cooler_rain:rain_glass_6"
+    ]
+  },
+  "rain_water": {
+    "subtitle": "sounds.cooler_rain.rain_water",
+    "sounds": [
+      "cooler_rain:rain_water_1",
+      "cooler_rain:rain_water_2",
+      "cooler_rain:rain_water_3",
+      "cooler_rain:rain_water_4",
+      "cooler_rain:rain_water_5",
+      "cooler_rain:rain_water_6"
+    ]
+  },
+  "rain_amethyst": {
+    "subtitle": "sounds.cooler_rain.rain_amethyst",
+    "sounds": [
+      "cooler_rain:rain_amethyst_1",
+      "cooler_rain:rain_amethyst_2",
+      "cooler_rain:rain_amethyst_3",
+      "cooler_rain:rain_amethyst_4",
+      "cooler_rain:rain_amethyst_5",
+      "cooler_rain:rain_amethyst_6",
+      "cooler_rain:rain_amethyst_7"
+    ]
+  },
+  "rain_noteblock": {
+    "subtitle": "sounds.cooler_rain.rain_noteblock",
+    "sounds": [
+      "cooler_rain:rain_noteblock_1",
+      "cooler_rain:rain_noteblock_2",
+      "cooler_rain:rain_noteblock_3",
+      "cooler_rain:rain_noteblock_4",
+      "cooler_rain:rain_noteblock_5",
+      "cooler_rain:rain_noteblock_6",
+      "cooler_rain:rain_noteblock_7",
+      "cooler_rain:rain_noteblock_8",
+      "cooler_rain:rain_noteblock_9",
+      "cooler_rain:rain_noteblock_10",
+      "cooler_rain:rain_noteblock_11",
+      "cooler_rain:rain_noteblock_12",
+      "cooler_rain:rain_noteblock_13",
+      "cooler_rain:rain_noteblock_14",
+      "cooler_rain:rain_noteblock_15",
+      "cooler_rain:rain_noteblock_16"
+    ]
+  },
+  "rain_lava": {
+    "subtitle": "sounds.cooler_rain.rain_lava",
+    "sounds": [
+      "cooler_rain:rain_lava_1",
+      "cooler_rain:rain_lava_2",
+      "cooler_rain:rain_lava_3",
+      "cooler_rain:rain_lava_4",
+      "cooler_rain:rain_lava_5",
+      "cooler_rain:rain_lava_6",
+      "cooler_rain:rain_lava_7",
+      "cooler_rain:rain_lava_8",
+      "cooler_rain:rain_lava_9",
+      "cooler_rain:rain_lava_10",
+      "cooler_rain:rain_lava_11",
+      "cooler_rain:rain_lava_12"
+    ]
+  }
+}
