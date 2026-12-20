@@ -3,7 +3,7 @@ package dev.coolerrain.audio;
 import dev.coolerrain.CoolerRain;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.TagKey;
@@ -51,7 +51,7 @@ public class RainSoundCache {
     }
 
     private static TagKey<Block> tag(String name) {
-        return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(CoolerRain.MOD_ID, name));
+        return TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(CoolerRain.MOD_ID, name));
     }
 
     private static RainImpactSound resolve(BlockState blockState) {
