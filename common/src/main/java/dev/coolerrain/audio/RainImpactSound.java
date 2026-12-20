@@ -1,9 +1,9 @@
-package dev.coolerrain.sound;
+package dev.coolerrain.audio;
 
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 
-public record SoundProfile(
+public record RainImpactSound(
         SoundEvent sound,
         SoundSource source,
         float volume,
