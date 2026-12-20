@@ -2,11 +2,10 @@ package dev.coolerrain.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import dev.coolerrain.CoolerRain;
-import dev.coolerrain.logic.CoolerRainLogic;
-import dev.coolerrain.sound.ModSounds;
-import dev.coolerrain.sound.SoundProfile;
+import dev.coolerrain.audio.RainSoundCache;
+import dev.coolerrain.audio.RainImpactSound;
 import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.client.renderer.WeatherEffectRenderer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
@@ -14,10 +13,10 @@ import net.minecraft.world.level.block.state.BlockState;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
-@Mixin(ClientLevel.class)
+@Mixin(WeatherEffectRenderer.class)
 public class ClientLevelMixin {
 
-    @WrapOperation(method = "tickWeatherEffects", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/multiplayer/ClientLevel;playLocalSound(Lnet/minecraft/core/BlockPos;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FFZ)V"))
+    @WrapOperation(method = "tickRainParticles", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/multiplayer/ClientLevel;playLocalSound(Lnet/minecraft/core/BlockPos;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FFZ)V"))
     private void onRainSound(
             ClientLevel level,
             BlockPos pos,
@@ -34,7 +33,7 @@ public class ClientLevelMixin {
             targetPos = pos;
             state = level.getBlockState(pos);
         }
-        SoundProfile profile = CoolerRainLogic.getProfile(state);
+        RainImpactSound profile = RainSoundCache.getProfile(state);
 
 
         original.call(level, targetPos, profile.sound(), profile.source(), profile.volume(), profile.pitch(), false);
