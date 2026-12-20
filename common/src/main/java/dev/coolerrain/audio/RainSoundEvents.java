@@ -1,13 +1,11 @@
-package dev.coolerrain.sound;
+package dev.coolerrain.audio;
 
 import dev.coolerrain.platform.Services;
-import net.minecraft.client.multiplayer.ClientLevel;
-import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvent;
 
 import java.util.function.Supplier;
 
-public class ModSounds {
+public class RainSoundEvents {
     public static final Supplier<SoundEvent> RAIN_METAL = registerSound("rain_metal");
     public static final Supplier<SoundEvent> RAIN_GLASS = registerSound("rain_glass");
     public static final Supplier<SoundEvent> RAIN_FABRIC = registerSound("rain_fabric");
